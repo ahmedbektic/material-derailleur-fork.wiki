@@ -1,4 +1,4 @@
-
+```
 echo -e "nameserver 1.1.1.1\nnameserver 8.8.8.8" | sudo tee /etc/resolv.conf
 ping -c 3 cloudflare.com
 
@@ -35,3 +35,4 @@ ping -c 3 cloudflare.com
 Then the real test — reboot and confirm it survives:
 
 sudo reboot
+```
